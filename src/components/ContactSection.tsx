@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { CheckCircle2, ExternalLink, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BRAND_CONFIG, INQUIRY_SUBJECTS, buildWhatsAppLink } from '../data/smartDeco';
+import { LocationMap } from './LocationMap';
 
 interface FormValues {
   name: string;
@@ -132,9 +133,13 @@ export function ContactSection() {
                 <div>
                   <dt className="text-xs tracking-[0.16em] uppercase text-gold-light flex items-center gap-2">
                     <MapPin className="w-3.5 h-3.5" strokeWidth={1.7} aria-hidden="true" />
-                    <span>Zone d’activité</span>
+                    <span>Adresse</span>
                   </dt>
-                  <dd className="mt-1.5 text-sm text-ivory/85">{BRAND_CONFIG.location}</dd>
+                  <dd className="mt-1.5 text-sm text-ivory/90 leading-relaxed">
+                    <span className="block font-medium">{BRAND_CONFIG.addressDistrict}</span>
+                    <span className="block text-ivory/80">{BRAND_CONFIG.addressStreet}</span>
+                    <span className="block text-ivory/75">{BRAND_CONFIG.location}</span>
+                  </dd>
                 </div>
               </dl>
             </div>
@@ -351,6 +356,9 @@ export function ContactSection() {
             )}
           </div>
         </div>
+
+        {/* Interactive Google Maps panel */}
+        <LocationMap />
       </div>
     </section>
   );

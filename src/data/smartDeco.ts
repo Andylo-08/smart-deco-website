@@ -1,7 +1,17 @@
 export const BRAND_CONFIG = {
   name: 'SMART DECO',
   tagline: "L'art de transformer les espaces.",
-  location: 'Niger',
+  location: 'Niamey, Niger',
+  addressDistrict: 'Quartier Koira Kano',
+  addressStreet: 'Avenue Askia Mohamed',
+  addressFull: 'Quartier Koira Kano, Avenue Askia Mohamed, Niamey, Niger',
+  mapsQuery: 'Avenue Askia Mohamed, Koira Kano, Niamey, Niger',
+  googleMapsSearchHref: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+    'Avenue Askia Mohamed, Koira Kano, Niamey, Niger'
+  )}`,
+  googleMapsDirectionsHref: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+    'Avenue Askia Mohamed, Koira Kano, Niamey, Niger'
+  )}`,
   phoneDisplay: '+227 99 21 90 19',
   phoneHref: 'tel:+22799219019',
   whatsappNumber: '22799219019',

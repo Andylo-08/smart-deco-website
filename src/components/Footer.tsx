@@ -1,4 +1,4 @@
-import { MessageCircle, Phone } from 'lucide-react';
+import { MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BRAND_CONFIG, NAV_LINKS } from '../data/smartDeco';
 
 export function Footer() {
@@ -69,6 +69,23 @@ export function Footer() {
                   aria-hidden="true"
                 />
                 <span>Écrire sur WhatsApp</span>
+              </a>
+              <a
+                href={BRAND_CONFIG.googleMapsSearchHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-3 text-sm text-ivory/80 hover:text-gold-light transition-colors w-fit pt-1"
+              >
+                <MapPin
+                  className="w-4 h-4 text-gold-light shrink-0 mt-0.5"
+                  strokeWidth={1.7}
+                  aria-hidden="true"
+                />
+                <span>
+                  {BRAND_CONFIG.addressDistrict}, {BRAND_CONFIG.addressStreet}
+                  <br />
+                  {BRAND_CONFIG.location}
+                </span>
               </a>
             </div>
           </div>
